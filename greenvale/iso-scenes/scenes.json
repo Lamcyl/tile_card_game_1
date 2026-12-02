@@ -348,5 +348,105 @@
   "setting": "A gorge in the Misty Highlands : on the near side a flat-topped calling rock, across the gorge a broad grey cliff face. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs; with a stream or river, a raised bank, a low rise.",
   "draw": "The calling rock, lit, with a wind-bent pine. Leading lines: the gorge and the cliff face across it. Value: grey cliff and dark cedars behind, mist in the gorge, ochre pasture in front.",
   "time": "afternoon: warm daylight from the upper left, medium shadows."
+ },
+ {
+  "id": 36,
+  "file": "36-storm-ridge.jpg",
+  "title": "Storm Ridge",
+  "monster": "Storm kamaitachi (Lightning)",
+  "where": "Misty Highlands, the high ridge",
+  "setting": "A narrow, exposed rocky ridge high in the Misty Highlands, in a storm. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs; with a raised bank.",
+  "draw": "A lightning-split pine on the crest, smoking. Leading lines: the ridge line and the grass flattened by the wind. Value: dark storm light, pale rock on the crest, flashes.",
+  "time": "afternoon: warm daylight from the upper left, medium shadows."
+ },
+ {
+  "id": 37,
+  "file": "37-the-featureless-mound.jpg",
+  "title": "The Featureless Mound",
+  "monster": "Hundun (Earth)",
+  "where": "Misty Highlands, the basin's centre",
+  "setting": "A shallow basin in the Misty Highlands, ringed by four standing stones. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs; with a low rise.",
+  "draw": "A perfectly smooth, featureless mound, placed dead centre on purpose (the Centre), in a ring of mist. Detail: seven small dark holes in a line across its front, the last one fresh. Leading lines: four standing stones mark the cardinal points. Value: dark cedars round the rim, ochre basin, the pale mound.",
+  "time": "afternoon: warm daylight from the upper left, medium shadows."
+ },
+ {
+  "id": 38,
+  "file": "38-the-struck-cedars.jpg",
+  "title": "The Struck Cedars",
+  "monster": "Raijū (Lightning, elite)",
+  "where": "Misty Highlands",
+  "setting": "A stand of tall cedars on a rise in the Misty Highlands, as a storm passes. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs.",
+  "draw": "The freshly split cedar, smoking, the ground scorched around it. Leading lines: the ring of cedars, two more with old spiral scars. Value: storm light, dark cedars, pale fresh wood.",
+  "time": "afternoon: warm daylight from the upper left, medium shadows."
+ },
+ {
+  "id": 39,
+  "file": "39-the-black-cloud-pass.jpg",
+  "title": "The Black-Cloud Pass",
+  "monster": "Nue (Lightning, boss)",
+  "where": "Misty Highlands, the region's exit",
+  "setting": "The pass at the top of the Misty Highlands, Greenvale's exit: the path climbs through a gap in the cliff between two great standing stones with shimenawa ropes (the gate). The boss stands beside it. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs; with a path, a raised bank.",
+  "draw": "The pass between the roped stones, under a low black cloud. Leading line: the path climbing up through the gap. Secondary: an old arrow stuck in a cedar beside the path. Value: night; black cloud, grey stones, pale path.",
+  "time": "night: dark blue shade, light only from the scene's own lamps, fires or glows; deep shadows."
+ },
+ {
+  "id": 40,
+  "file": "40-the-waystation-graves.jpg",
+  "title": "The Waystation Graves",
+  "monster": "Jiangshi (Shadow)",
+  "where": "Mossy Ruins, at night",
+  "setting": "An overgrown graveyard beside the ruined shrine on the old road through the Mossy Ruins, under cedars, at night. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs; with a path.",
+  "draw": "One opened grave, earth thrown out, among rows of mossy stones. Secondary: on the path a dropped bamboo pole and bell, a scatter of rice, a small mirror on a post. Leading line: the old road. Value: night; dark cedars, pale stones, mist, two lit stone lanterns.",
+  "time": "night: dark blue shade, light only from the scene's own lamps, fires or glows; deep shadows."
+ },
+ {
+  "id": 41,
+  "file": "41-lantern-torii.jpg",
+  "title": "Lantern Torii",
+  "monster": "Chōchin-obake (Fire)",
+  "where": "Mossy Ruins",
+  "setting": "The approach to a ruined shrine in the Mossy Ruins : a mossy stone path lined with stone lanterns, ending at a broken torii. (The lantern's second home, after Old Oak Wood.) Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs; with a path.",
+  "draw": "One old paper lantern hanging from the torii's fallen crossbeam. Leading lines: the stone path and the two rows of stone lanterns. Value: dusk into night; dark cedars, warm lantern pools leading in.",
+  "time": "late afternoon: golden, low light, long shadows."
+ },
+ {
+  "id": 42,
+  "file": "42-the-banner-field.jpg",
+  "title": "The Banner Field",
+  "monster": "Ittan-momen (Wind)",
+  "where": "Mossy Ruins",
+  "setting": "The ruined shrine's old flag field in the Mossy Ruins, ringed by cedars. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs.",
+  "draw": "One long white cloth torn free and caught high in the tallest cedar, streaming in the wind. Leading lines: rows of tattered banners all streaming the same way. Value: dark cedars, the pale cloth.",
+  "time": "late afternoon: golden, low light, long shadows."
+ },
+ {
+  "id": 43,
+  "file": "43-the-moat-slope.jpg",
+  "title": "The Moat Slope",
+  "monster": "Noppera-bō (Shadow)",
+  "where": "Mossy Ruins, at night",
+  "setting": "A lonely path climbing beside an old moat along a ruined wall in the Mossy Ruins, at night. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs; with a stream or river, a path, a raised bank.",
+  "draw": "The spot by the moat at the slope's crest where she crouched: a dropped comb on the stones. Leading line: the slope path along the dark water. Value: night; black moat, grey wall, one unlit lantern, a cold pool of light.",
+  "time": "night: dark blue shade, light only from the scene's own lamps, fires or glows; deep shadows."
+ },
+ {
+  "id": 44,
+  "file": "44-the-seamless-wall.jpg",
+  "title": "The Seamless Wall",
+  "monster": "Great nurikabe (Earth, elite)",
+  "where": "Mossy Ruins",
+  "setting": "The old road through the Mossy Ruins, among broken walls and pillars. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs; with a path, a raised bank.",
+  "draw": "Where the road runs straight into one enormous mossy wall, whole and seamless, unlike every broken wall around it. Detail: footprints wander along its foot looking for an end; a stick lies at its base. Leading line: the road. Value: the wall is the big dark mass; broken ruins and cedars at the sides.",
+  "time": "afternoon: warm daylight from the upper left, medium shadows."
+ },
+ {
+  "id": 45,
+  "file": "45-the-unburied-field.jpg",
+  "title": "The Unburied Field",
+  "monster": "Gashadokuro (Shadow, boss)",
+  "where": "Mossy Ruins, the exit",
+  "setting": "Below the last ruined archway of the Mossy Ruins, the sub-area's exit: an old battlefield. The boss stands beside the gate. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs; with a path.",
+  "draw": "The ruined archway, a heap of pale bones at its foot. Leading line: the path through the field to the arch. Texture: overgrown mounds, weathered bones half sunk in the moss, dead snags. Value: night; dark cedars, pale bones, low mist, crows against the sky.",
+  "time": "night: dark blue shade, light only from the scene's own lamps, fires or glows; deep shadows."
  }
 ]
