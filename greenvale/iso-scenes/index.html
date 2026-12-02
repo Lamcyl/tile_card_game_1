@@ -8,7 +8,7 @@
    PICTURE: the scene itself, large, with the strip of all 18 plinths below.
    COLOUR and TYPE: deep moss ground, white plinths, one amber accent; Pixelify Sans titles, Nunito text.
    LAYOUT: scene left, card right; strip under; stacks on phones. */
-:root{color-scheme:light dark;--bg:light-dark(#e7ece2,#17221b);--ink:light-dark(#18231b,#e9efe4);--dim:light-dark(#4f5d52,#a7b5a8);--card:light-dark(#f7f9f3,#213027);--line:light-dark(#c9d3c4,#34463a);--acc:#d9952b}
+:root{color-scheme:light dark;--stage:light-dark(#f1f4ec,#1c2a2f);--bg:light-dark(#e7ece2,#141e18);--ink:light-dark(#18231b,#e9efe4);--dim:light-dark(#4f5d52,#a7b5a8);--card:light-dark(#f7f9f3,#213027);--line:light-dark(#c9d3c4,#34463a);--acc:#d9952b}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
@@ -16,12 +16,15 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system
 h1{font:600 clamp(28px,4vw,44px)/1.05 "Pixelify Sans",system-ui,sans-serif;margin:0 0 6px;text-wrap:balance}
 .sub{color:var(--dim);margin:0 0 22px;max-width:70ch}
 .view{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(16px,2.5vw,34px);align-items:start}
-.plinth{background:#fff;border-radius:14px;box-shadow:0 1px 0 rgba(0,0,0,.08),0 18px 40px -18px rgba(0,0,0,.45);overflow:hidden;position:relative}
-.plinth img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;image-rendering:pixelated;background:#fff}
+.plinth{background:var(--stage);transition:background .2s;border-radius:14px;box-shadow:0 1px 0 rgba(0,0,0,.08),0 18px 40px -18px rgba(0,0,0,.45);overflow:hidden;position:relative}
+.plinth img{display:block;width:100%;height:auto;aspect-ratio:6/5;object-fit:contain;image-rendering:pixelated;padding:4%}
 .nav{position:absolute;inset:auto 10px 10px auto;display:flex;gap:8px}
 button{font:inherit;font-weight:700;min-width:44px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;padding:0 14px}
 button:focus-visible,.th:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.nav button{background:rgba(24,35,27,.82);color:#fff;border-color:transparent}
+.bg{display:inline-flex;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:0 0 22px}
+.bg button{border:0;border-radius:0;min-width:84px;background:var(--card)}
+.bg button[aria-pressed=true]{background:var(--acc);color:#1b1206}
+.nav button{background:var(--card);color:var(--ink);border-color:var(--line)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2vw,26px)}
 .num{font:600 15px "Pixelify Sans",system-ui;color:var(--acc)}
 .card h2{font:600 clamp(26px,2.6vw,34px)/1.08 "Pixelify Sans",system-ui;margin:4px 0 10px;text-wrap:balance}
@@ -32,7 +35,7 @@ dl{margin:0}dt{font-size:13px;font-weight:700;color:var(--dim);margin-top:12px}d
 .file{margin-top:16px;font-size:13px;color:var(--dim);overflow-wrap:anywhere}
 .strip{display:flex;align-items:flex-start;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px 2px 10px;margin-top:22px}
 .th{flex:none;width:118px;scroll-snap-align:start;background:none;border:0;padding:0;text-align:left;color:var(--ink);cursor:pointer;border-radius:10px}
-.th img{width:118px;height:118px;object-fit:contain;background:#fff;border-radius:10px;border:2px solid transparent;display:block;image-rendering:pixelated}
+.th img{width:118px;height:118px;object-fit:contain;background:var(--stage);padding:6px;image-rendering:pixelated;border-radius:10px;border:2px solid transparent;display:block;image-rendering:pixelated}
 .th[aria-current=true] img{border-color:var(--acc)}
 .th span{display:block;font-size:13px;line-height:1.25;margin-top:5px}
 .th b{font:600 13px "Pixelify Sans";color:var(--acc)}
@@ -42,7 +45,8 @@ dl{margin:0}dt{font-size:13px;font-weight:700;color:var(--dim);margin-top:12px}d
 </style></head><body>
 <main class="band">
 <h1>Greenvale in isometric</h1>
-<p class="sub">Scenes 1–18 of the bestiary, each as its own diorama block: Sunny Meadows, Old Oak Wood, Bamboo Valley and Firefly Marsh. Use the arrows, the arrow keys or the strip to move between them.</p>
+<p class="sub" style="margin-bottom:14px">Scenes 1–18 of the bestiary, each as its own diorama block: Sunny Meadows, Old Oak Wood, Bamboo Valley and Firefly Marsh. Use the arrows, the arrow keys or the strip to move between them, and the switch to see them on a light or dark background.</p>
+<div class="bg" role="group" aria-label="Background"><button id="bLight" type="button">Light</button><button id="bDark" type="button">Dark</button></div>
 <section class="view">
   <div class="plinth"><img id="pic" alt="" width="1024" height="1024"><div class="nav"><button id="prev" aria-label="Previous scene">‹</button><button id="next" aria-label="Next scene">›</button></div></div>
   <article class="card" aria-live="polite">
@@ -64,18 +68,18 @@ let last = '';
 S.forEach((s, i) => {
   if (s.area !== last) { const g = document.createElement('div'); g.className = 'grp'; g.textContent = s.area; strip.appendChild(g); last = s.area; }
   const b = document.createElement('button'); b.className = 'th'; b.type = 'button';
-  const im = document.createElement('img'); im.src = s.file; im.alt = ''; im.loading = 'lazy';
+  const im = document.createElement('img'); im.src = 'cut/' + s.file.replace('.jpg', '.png'); im.alt = ''; im.loading = 'lazy';
   const sp = document.createElement('span'); const n = document.createElement('b'); n.textContent = String(s.id).padStart(2, '0') + ' ';
   sp.appendChild(n); sp.appendChild(document.createTextNode(s.title));
   b.appendChild(im); b.appendChild(sp); b.addEventListener('click', () => go(i)); strip.appendChild(b); s.el = b;
 });
 function go(i, push = true) {
   cur = (i + S.length) % S.length; const s = S[cur];
-  $('pic').src = s.file; $('pic').alt = s.title + ' diorama';
+  $('pic').src = 'cut/' + s.file.replace('.jpg', '.png'); $('pic').alt = s.title + ' diorama';
   $('num').textContent = 'Scene ' + String(s.id).padStart(2, '0') + ' of 45';
   $('title').textContent = s.title; $('mon').textContent = s.monster; $('area').textContent = s.area;
   $('where').textContent = s.where; $('setting').textContent = s.setting; $('draw').textContent = s.draw; $('time').textContent = s.time;
-  $('file').textContent = s.file;
+  $('file').textContent = s.file + ' · cut out as cut/' + s.file.replace('.jpg', '.png');
   S.forEach((t, j) => t.el.setAttribute('aria-current', j === cur));
   strip.scrollTo({ left: s.el.offsetLeft - strip.clientWidth / 2 + s.el.clientWidth / 2, behavior: push ? 'smooth' : 'auto' });
   if (push) { try { history.replaceState(null, '', '#s' + String(s.id).padStart(2, '0')); } catch (e) {} }
@@ -84,5 +88,13 @@ $('prev').addEventListener('click', () => go(cur - 1)); $('next').addEventListen
 addEventListener('keydown', e => { if (e.key === 'ArrowLeft') go(cur - 1); if (e.key === 'ArrowRight') go(cur + 1); });
 function fromHash() { const m = /^#s(\d+)$/.exec(location.hash); const i = m ? S.findIndex(s => s.id === +m[1]) : -1; go(i >= 0 ? i : 0, false); }
 addEventListener('hashchange', fromHash); fromHash();
+function setBg(mode, save = true) {
+  document.documentElement.setAttribute('data-theme', mode);
+  $('bLight').setAttribute('aria-pressed', mode === 'light'); $('bDark').setAttribute('aria-pressed', mode === 'dark');
+  if (save) { try { localStorage.setItem('gv-bg', mode); } catch (e) {} }
+}
+let saved = null; try { saved = localStorage.getItem('gv-bg'); } catch (e) {}
+setBg(saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'), false);
+$('bLight').addEventListener('click', () => setBg('light')); $('bDark').addEventListener('click', () => setBg('dark'));
 }
 </script></body></html>
