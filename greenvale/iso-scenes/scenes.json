@@ -178,5 +178,175 @@
   "setting": "A bog in Firefly Marsh: moss hummocks between dark pools, a few birches (her companion the leshy is a forest spirit). Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs; with a pond or pool.",
   "draw": "A dead tree on a hummock island, draped in moss like hair. Leading line: a false path of tussocks leading out toward it, ending in deep water: the lure. Value: dark pools, mid moss, the lit island.",
   "time": "afternoon: warm daylight from the upper left, medium shadows."
+ },
+ {
+  "id": 19,
+  "file": "19-the-kappa-slide.jpg",
+  "title": "The Kappa Slide",
+  "monster": "Kappa (Water)",
+  "where": "Firefly Marsh",
+  "setting": "A slow creek bend in Firefly Marsh, under a leaning willow. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs; with a stream or river, a pond or pool.",
+  "draw": "A worn mud slide down the bank into a deep pool, webbed prints in the mud, a cucumber left on a flat rock. Leading line: the creek. Value: dark willow and water, mid marsh, the warm-lit bank.",
+  "time": "afternoon: warm daylight from the upper left, medium shadows."
+ },
+ {
+  "id": 20,
+  "file": "20-willow-of-lanterns.jpg",
+  "title": "Willow of Lanterns",
+  "monster": "Rokurokubi (Shadow, elite)",
+  "where": "Firefly Marsh, at night",
+  "setting": "A clean stream through Firefly Marsh at night, under a tall leaning willow. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs; with a stream or river.",
+  "draw": "The willow crown over the brightest swarm of fireflies. Leading lines: the willow's long trailing strands reach down to the lights like a stretching neck; the stream. Value: night, the green-gold swarm as the only light.",
+  "time": "night: dark blue shade, light only from the scene's own lamps, fires or glows; deep shadows."
+ },
+ {
+  "id": 21,
+  "file": "21-the-pearl-pool.jpg",
+  "title": "The Pearl Pool",
+  "monster": "Imugi (Water, boss)",
+  "where": "Firefly Marsh, the exit",
+  "setting": "The exit of Firefly Marsh : the marsh drains out through a deep channel that winds like a serpent between two rocky knolls. The boss stands beside the gap. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs; with a stream or river, a pond or pool, a low rise.",
+  "draw": "The moon reflected in the still black pool at the channel's head: the pearl it waits for. Leading line: the serpent-shaped channel winding up to the pool. Value: night; dark marsh and knolls, silver water, the bright moon-pearl.",
+  "time": "night: dark blue shade, light only from the scene's own lamps, fires or glows; deep shadows."
+ },
+ {
+  "id": 22,
+  "file": "22-goblin-fire-terraces.jpg",
+  "title": "Goblin-Fire Terraces",
+  "monster": "Dokkaebi (Wood)",
+  "where": "Rice Terraces, at night",
+  "setting": "Flooded Rice Terraces at night, with a broad levee where the banks bend. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs.",
+  "draw": "A trampled wrestling ring on the broad levee under a lone tree, an old broom (the one man-made object) at its edge. Leading lines: the curving terrace banks; goblin-fire lights circle in. Value: night; flooded paddies mirror the sky, the pale ring, cold blue lights.",
+  "time": "night: dark blue shade, light only from the scene's own lamps, fires or glows; deep shadows."
+ },
+ {
+  "id": 23,
+  "file": "23-the-fox-den-above-the-paddies.jpg",
+  "title": "The Fox Den Above the Paddies",
+  "monster": "Kitsune (Fire)",
+  "where": "Rice Terraces",
+  "setting": "The top of the Rice Terraces, where a wooded slope with a little stream meets the highest paddy. Harvest time. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs; with a stream or river.",
+  "draw": "The den on the slope at the wood's edge, near the stream. Leading lines: the curving terraces of golden rice; at dusk a line of foxfire moves along a bank. Value: dark wood above, golden terraces, the warm-lit den.",
+  "time": "afternoon: warm daylight from the upper left, medium shadows."
+ },
+ {
+  "id": 24,
+  "file": "24-the-plunge-pool.jpg",
+  "title": "The Plunge Pool",
+  "monster": "Kappa (Water)",
+  "where": "Rice Terraces",
+  "setting": "The Rice Terraces ' irrigation channel, where it drops between two paddies into a deep plunge pool. (The kappa's second home, after Firefly Marsh.) Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs; with a stream or river, a pond or pool.",
+  "draw": "The plunge pool where the channel drops, cucumber vines on the bank above. Leading line: the channel running down through the terraces. Value: green paddies, one flooded paddy mirroring the sky, the light spray.",
+  "time": "morning to midday: clear daylight from the upper left, short shadows."
+ },
+ {
+  "id": 25,
+  "file": "25-the-wall-on-the-levee.jpg",
+  "title": "The Wall on the Levee",
+  "monster": "Nurikabe (Earth)",
+  "where": "Rice Terraces, at night",
+  "setting": "A levee path between flooded paddies in the Rice Terraces, at night. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs; with a path.",
+  "draw": "Where the path simply stops: mist and fireflies pile up against an unseen straight line, footprints turn back, a walking stick lies dropped. Leading line: the levee path. Value: night; dark paddies, the pale path ending at the mist.",
+  "time": "night: dark blue shade, light only from the scene's own lamps, fires or glows; deep shadows."
+ },
+ {
+  "id": 26,
+  "file": "26-the-abandoned-terraces.jpg",
+  "title": "The Abandoned Terraces",
+  "monster": "Nogitsune (Fire, elite)",
+  "where": "Rice Terraces, the upper slopes",
+  "setting": "The upper Rice Terraces, long abandoned and gone wild, above the tidy flooded paddies still in use. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs.",
+  "draw": "A collapsed bank with a fox hole in the pampas grass, faint foxfire. Leading lines: the broken terrace curves. Value: wild tangle above, the clear water and green rice below: the fox's land against the farmer's.",
+  "time": "afternoon: warm daylight from the upper left, medium shadows."
+ },
+ {
+  "id": 27,
+  "file": "27-the-rust-seep.jpg",
+  "title": "The Rust Seep",
+  "monster": "Bulgasari (Earth, boss)",
+  "where": "Rice Terraces, the top (exit)",
+  "setting": "The top of the Rice Terraces, the sub-area's exit: old stone retaining walls, cedars, and the path leaving through a gap in the top wall. The boss stands beside the gap. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs; with a path.",
+  "draw": "An iron-rich spring seeping rust-orange over the top wall at the gap (the gate): the beast's feeding ground. Leading lines: the path up through the terraces; the rust streaks running down. Value: dark cedars above, grey stone walls, the orange seep.",
+  "time": "afternoon: warm daylight from the upper left, medium shadows."
+ },
+ {
+  "id": 28,
+  "file": "28-the-pebble-spit.jpg",
+  "title": "The Pebble Spit",
+  "monster": "Jingwei (Wind)",
+  "where": "Mirror Lake",
+  "setting": "The south shore of Mirror Lake, where a long pebble spit reaches out into the water. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs; with a pond or pool.",
+  "draw": "The spit's tip, a heap of fresh twigs and stones beside a lone wind-bent pine. Leading line: the spit itself, built one beakful at a time. Value: open water, the pale shingle spit, the dark shore woods.",
+  "time": "afternoon: warm daylight from the upper left, medium shadows."
+ },
+ {
+  "id": 29,
+  "file": "29-rain-cove.jpg",
+  "title": "Rain Cove",
+  "monster": "Shachihoko (Water)",
+  "where": "Mirror Lake, the cold north shore",
+  "setting": "A cold cove on the north shore of Mirror Lake, under cedars, in the rain. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs; with a pond or pool.",
+  "draw": "A dark rock in the cove where a spout of water keeps rising. Secondary: a burnt snag on the shore, doused: a fire put out. Leading lines: the cove's curve and the rain rings. Value: grey rain light, dark cedars, the pale spout.",
+  "time": "morning to midday: clear daylight from the upper left, short shadows."
+ },
+ {
+  "id": 30,
+  "file": "30-dragon-gate-falls.jpg",
+  "title": "Dragon Gate Falls",
+  "monster": "Koi / carp (Water)",
+  "where": "Mirror Lake, the inlet",
+  "setting": "Where a stream enters Mirror Lake over a stepped rock fall between two mossy crags. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs; with a stream or river, a pond or pool, a low rise.",
+  "draw": "The fall, with a carp leaping it. Leading line: the inlet stream between the crags. Value: dark crags, white water, reedy shallows full of carp and lily pads.",
+  "time": "morning to midday: clear daylight from the upper left, short shadows."
+ },
+ {
+  "id": 31,
+  "file": "31-water-tiger-reeds.jpg",
+  "title": "Water-Tiger Reeds",
+  "monster": "Suiko (kappa, Water)",
+  "where": "Mirror Lake, the reed beds",
+  "setting": "The great reed beds at the edge of Mirror Lake. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs; with a pond or pool.",
+  "draw": "A hidden pool at the end of a narrow channel pushed through the reeds, reeds flattened along it. Leading line: the channel. Motif: light falling through the reeds in stripes, a tiger's stripes. Value: dense dark reeds, the dark channel, the lit pool.",
+  "time": "afternoon: warm daylight from the upper left, medium shadows."
+ },
+ {
+  "id": 32,
+  "file": "32-the-sumo-sandbar.jpg",
+  "title": "The Sumo Sandbar",
+  "monster": "Kawatarō (kappa, Water, elite)",
+  "where": "Mirror Lake, the river mouth",
+  "setting": "Where a river enters Mirror Lake : a sandbar at the mouth, under willows. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs; with a stream or river, a pond or pool.",
+  "draw": "A trampled sumo ring on the sandbar, webbed prints all round it, drag marks into the water, a cucumber left nearby. Leading lines: the river and the curve of the bar. Value: dark willows, the bright sand, the lake.",
+  "time": "afternoon: warm daylight from the upper left, medium shadows."
+ },
+ {
+  "id": 33,
+  "file": "33-the-keystone-shallows.jpg",
+  "title": "The Keystone Shallows",
+  "monster": "Ōnamazu (Water, boss)",
+  "where": "Mirror Lake, the outlet (exit)",
+  "setting": "The outlet of Mirror Lake, the sub-area's exit, where the lake drains away over a mudflat. The boss waits beside the outlet. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs; with a stream or river, a pond or pool.",
+  "draw": "The keystone pinning the mudflat, fissures radiating from it. Leading lines: the fissures and the outlet stream. Value: the lit mudflat and stone against the lake and dark shore woods.",
+  "time": "afternoon: warm daylight from the upper left, medium shadows."
+ },
+ {
+  "id": 34,
+  "file": "34-the-demon-s-cavern.jpg",
+  "title": "The Demon's Cavern",
+  "monster": "Oni (Earth)",
+  "where": "Misty Highlands, the northeast",
+  "setting": "The northeast corner of the Misty Highlands' ochre pasture: a grey cliff with a cave mouth. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs; with a path, a low rise.",
+  "draw": "The cave mouth in the northeast cliff. Leading lines: a rocky path climbing the pasture to it; the cliff line. Secondary: a ring of seat-boulders and an old fire's ash in front of the cave. Value: dark cedars and cliff, ochre pasture, the black cave.",
+  "time": "afternoon: warm daylight from the upper left, medium shadows."
+ },
+ {
+  "id": 35,
+  "file": "35-echo-rock.jpg",
+  "title": "Echo Rock",
+  "monster": "Yamabiko (Wind)",
+  "where": "Misty Highlands, the gorge",
+  "setting": "A gorge in the Misty Highlands : on the near side a flat-topped calling rock, across the gorge a broad grey cliff face. Surroundings: Greenvale countryside: meadow grass, woods of oak, cedar and maple, bamboo and water as the scene needs; with a stream or river, a raised bank, a low rise.",
+  "draw": "The calling rock, lit, with a wind-bent pine. Leading lines: the gorge and the cliff face across it. Value: grey cliff and dark cedars behind, mist in the gorge, ochre pasture in front.",
+  "time": "afternoon: warm daylight from the upper left, medium shadows."
  }
 ]
